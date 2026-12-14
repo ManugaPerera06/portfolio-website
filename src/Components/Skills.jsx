@@ -7,15 +7,15 @@ const skillGroups = [
   },
   {
     title: 'Front-End Development',
-    items: ['HTML', 'CSS', 'React','React Native'],
+    items: ['HTML', 'CSS', 'React','React Native', 'Tailwind CSS'],
   },
   {
     title: 'Back-End & Databases',
-    items: ['Flask', 'REST APIs', 'Firebase', 'MySQL'],
+    items: ['Flask', 'PHP','REST APIs', 'Firebase', 'MySQL'],
   },
   {
     title: 'Tools',
-    items: ['Git', 'GitHub', 'VS Code', 'Antigravity', 'Postman', 'ClickUp', 'Expo'],
+    items: ['Git', 'GitHub', 'VS Code', 'Antigravity', 'Postman', 'ClickUp', 'Expo', 'Vercel'],
   },
   {
     title : 'Soft Skills',
