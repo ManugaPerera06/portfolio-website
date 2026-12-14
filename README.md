@@ -16,6 +16,7 @@ https://manuga-perera-dev.vercel.app
 * **Experience** – Overview of my professional journey and hands-on development work.
 * **Skills** – Categorized display of technical proficiencies across frontend, backend, tools, and frameworks.
 * **Projects** – Highlights of key software projects, featuring full-stack applications and machine learning implementations with direct source code and demo links.
+* **Volunteering** - A brief showcase on the events I've contributed/volunteered outside of my degree.
 * **Education** – Showcasing my academic background.
 * **Contact** – Interactive form and direct links to connect via email, GitHub, and LinkedIn.
 
