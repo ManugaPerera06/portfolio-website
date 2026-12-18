@@ -41,14 +41,6 @@ const projects = [
     github: 'https://github.com/ManugaPerera06/Pocket-Ledger',
     status: 'completed',
   },
-  {
-    title: 'Traffic Flow Manager',
-    description: 'This system gets traffic data of two junctions from CSV files provided, analyze them and returns an output to get better decisions on traffic flow on each junction.',
-    tags: ['Python'],
-    gradient: 'from-orange-500/20 to-amber-500/10',
-    github: 'https://github.com/ManugaPerera06/Traffic_Flow_Management',
-    status: 'completed',
-  },
 ];
 
 const statusStyles = {
