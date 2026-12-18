@@ -34,6 +34,14 @@ const projects = [
     status: 'ongoing',
   },
   {
+    title: 'Pocket-Ledger',
+    description: 'An application that is developed to record my personal pocket-money transactions. This system imported past data from an Excel file that I used to record.',
+    tags: ['React', 'Typescript', 'Vite', 'Tailwind CSS', 'Python', 'Flask', 'Gunicorn', 'SQLite'],
+    gradient: 'from-cyan-900/90 to-blue-900/10',
+    github: 'https://github.com/ManugaPerera06/Pocket-Ledger',
+    status: 'completed',
+  },
+  {
     title: 'Traffic Flow Manager',
     description: 'This system gets traffic data of two junctions from CSV files provided, analyze them and returns an output to get better decisions on traffic flow on each junction.',
     tags: ['Python'],
