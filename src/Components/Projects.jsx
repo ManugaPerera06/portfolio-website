@@ -22,7 +22,7 @@ const projects = [
     title: 'Portfolio Website',
     description: 'Developed to showcase skills, projects and education.',
     tags: ['React', 'Tailwind CSS', 'JavaScript', 'Vite'],
-    gradient: 'from-cyan-500/10 to-blue-500/10',
+    gradient: 'from-purple-900/80 to-blue-600/5',
     github: 'https://github.com/ManugaPerera06/portfolio-website',
   },
   {
