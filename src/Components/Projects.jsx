@@ -14,7 +14,7 @@ const projects = [
     title: 'FixIT',
     description: 'A mobile application prototype designed to connect homeowners with verified repair professionals for quick and reliable home maintenance services.',
     tags: ['Flutter', 'Dart'],
-    gradient: 'from-purple-500/25 to-cyan-500/10',
+    gradient: 'from-purple-600/5 to-cyan-900/5',
     github: 'https://github.com/SemikaVidusha/Fix-IT-Codesprint',
     status: 'completed',
   },
