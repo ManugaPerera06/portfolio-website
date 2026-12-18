@@ -11,7 +11,7 @@ const skillGroups = [
   },
   {
     title: 'Back-End & Databases',
-    items: ['Flask', 'PHP','REST APIs', 'Firebase', 'MySQL'],
+    items: ['Flask', 'PHP','REST APIs', 'Firebase', 'MySQL', 'SQLite'],
   },
   {
     title: 'Tools',
